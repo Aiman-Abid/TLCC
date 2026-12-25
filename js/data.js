@@ -36,7 +36,7 @@ const newsData = {
                 title: "College Facilities",
                 description: "Modern facilities support students in their academic journey.",
                 info: "• The college focuses on providing useful educational facilities.\n• Well-equipped classrooms support effective teaching and learning.\n• Science and computer labs offer practical, hands-on experience.\n• A library with a wide range of books supports research and reading.",
-                images: ["res/img/facility_1.jpg", "res/img/facility_2.jpg", "res/imgfacility_3.jpg"]
+               images: ["res/img/facility_1.jpg", "res/img/facility_2.jpg", "res/img/facility_3.jpg"]
             }
         ]
     },
@@ -86,7 +86,7 @@ const newsData = {
             },
             {
                 image: "res/img/classroom2.jpg",
-                title: "Acadmic Session",
+                title: "Academic Session",
                 description:"Discover the academic structure, session guidelines, and regular evaluation at The Lahore City College Zafarwal.",
                 info: "• Comprehensive orientation sessions welcome new students and introduce college rules, faculty, and campus resources.\n•Parent-Teacher Meetings (PTMs) and detailed report cards keep parents informed about student performance.",
                 images: ["res/img/seating_1.jpg", "res/img/seating_2.jpg", "res/img/seating_3.jpg"]
@@ -337,7 +337,7 @@ const newsData = {
         ]
     },
 /* ---------- 06 ENVIRONMENT & LABS ---------- */
-    environment: {
+   labs: {
         tag: "COLLEGE ENVIRONMENT & LABS",
         title: "Our College Environment & Labs",
         description: "Take a look at the peaceful, clean and positive environment of our college.",
